@@ -3,6 +3,7 @@
 //npm install express
 
 //npm i -g nodemon
+//npm i  nodemon
 
 //nodemon server.js
 
@@ -10,6 +11,8 @@
 //  res.sendFile("./views/home.html", {root: __dirname})
 
 // file(.gitignore)
+
+// npm i mongoose
 
 
 //extenstion : ( Path Intellisense)
