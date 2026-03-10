@@ -1,0 +1,15 @@
+// npm init -y
+
+//npm install express
+
+//npm i -g nodemon
+
+//nodemon server.js
+
+// res.send("<h1>Hello Ahmeed</h1>")
+//  res.sendFile("./views/home.html", {root: __dirname})
+
+// file(.gitignore)
+
+
+//extenstion : ( Path Intellisense)
